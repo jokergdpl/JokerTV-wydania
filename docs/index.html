@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joker TV – darmowy odtwarzacz IPTV na Android TV i telefon</title>
+<meta name="description" content="Darmowy odtwarzacz IPTV na telewizory z Android TV i Google TV oraz telefony z Androidem. Bez reklam, bez zakładania konta. Działa z danymi od Twojego dostawcy.">
+<meta name="theme-color" content="#5B2FB8">
+<meta property="og:title" content="Joker TV">
+<meta property="og:description" content="Darmowy odtwarzacz IPTV na telewizor i telefon z Androidem.">
+<meta property="og:image" content="https://jokergdpl.github.io/JokerTV-wydania/obrazy/podglad.png">
+<link rel="icon" href="obrazy/ikona.png">
+<link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+
+<header class="hero">
+  <nav aria-label="Główna">
+    <a class="name" href="#">Joker TV</a>
+    <a href="#mozliwosci">Możliwości</a>
+    <a href="#instalacja">Instalacja</a>
+    <a href="#pytania">Pytania</a>
+  </nav>
+
+  <div class="stage">
+    <div class="pitch">
+      <h1>Darmowy odtwarzacz IPTV na telewizor i telefon</h1>
+      <p>Wpisujesz dane od swojego dostawcy i oglądasz. Bez reklam i bez zakładania konta.</p>
+      <a class="get" href="https://github.com/jokergdpl/JokerTV-wydania/releases/latest/download/JokerTV.apk">Pobierz Joker TV</a>
+      <p class="needs">Plik APK na Androida 7.0 lub nowszego: telewizory i przystawki z Android TV albo Google TV oraz telefony.</p>
+    </div>
+
+    <img class="jester" src="obrazy/blazen.webp" width="484" height="989" alt="">
+
+    <div class="set">
+      <svg viewBox="0 0 1000 770" aria-hidden="true">
+        <g fill="none" stroke="#F4F1FA" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M392 12 L497 98 L612 6"/>
+          <path d="M31 103 C260 96 700 108 968 98 C974 260 964 470 971 652 C700 660 300 648 29 656 C36 470 24 280 31 103 Z" fill="#130E1E"/>
+          <path d="M282 662 L238 762 M716 660 L764 760"/>
+        </g>
+        <path d="M50 119 C300 115 720 123 951 117 C955 300 948 480 952 636 C700 640 280 632 48 638 C53 470 45 290 50 119 Z" fill="none" stroke="#8BE04E" stroke-width="7" stroke-linejoin="round"/>
+      </svg>
+      <img id="ekran" src="obrazy/tv-kanaly.webp" width="1440" height="810" alt="Lista kanałów z kategoriami, trwającą audycją i jej opisem">
+      <span id="numer" aria-hidden="true">1</span>
+    </div>
+  </div>
+
+  <div class="remote">
+    <div role="group" aria-label="Przełącz ekran na telewizorze">
+      <button type="button" aria-pressed="true" data-img="tv-kanaly" data-alt="Lista kanałów z kategoriami, trwającą audycją i jej opisem"><b>1</b> Kanały</button>
+      <button type="button" aria-pressed="false" data-img="tv-program" data-alt="Program TV: kanały w wierszach, godziny w kolumnach"><b>2</b> Program TV</button>
+      <button type="button" aria-pressed="false" data-img="tv-filmy" data-alt="Filmy: okładki podzielone na kategorie"><b>3</b> Filmy</button>
+      <button type="button" aria-pressed="false" data-img="tv-film" data-alt="Strona filmu z opisem, oceną i przyciskiem Oglądaj"><b>4</b> Opis filmu</button>
+      <button type="button" aria-pressed="false" data-img="tv-szukaj" data-alt="Wyszukiwarka z filtrem rodzaju, sortowaniem i listą wyników"><b>5</b> Szukanie</button>
+      <button type="button" aria-pressed="false" data-img="tv-odtwarzacz" data-alt="Oglądanie kanału z paskiem trwającej audycji"><b>6</b> Oglądanie</button>
+    </div>
+    <p>Naciśnij przycisk albo cyfrę na klawiaturze. Kanały, filmy i plakaty na zdjęciach są zmyślone.</p>
+  </div>
+</header>
+
+<main id="tresc">
+  <section id="mozliwosci" class="wide">
+    <h2>Zrobiony pod pilota</h2>
+    <dl>
+      <div><dt>Program TV w kanałach</dt><dd>Przy każdym kanale widać, co leci i ile zostało do końca. Osobny przewodnik pokazuje dwie doby.</dd></div>
+      <div><dt>Numery jak na dekoderze</dt><dd>Zakładka „Własne” układa kanały pod numerami znanymi z UPC (Play) na dekoderze Horizon. Każdy kanał jest raz, w najlepszej jakości.</dd></div>
+      <div><dt>Sam wraca po zacięciu</dt><dd>Gdy kanał przestaje odbierać dane, aplikacja po chwili łączy się od nowa. Nie trzeba przełączać tam i z powrotem.</dd></div>
+      <div><dt>Filmy i seriale od miejsca przerwania</dt><dd>Zaczęte tytuły czekają w „Oglądaj dalej”, a po odcinku jest następny.</dd></div>
+      <div><dt>Szukanie po rodzaju</dt><dd>Komedie, kryminały, dokumenty. Wyniki ułożysz alfabetycznie, od najnowszych albo według oceny, jako okładki lub listę.</dd></div>
+      <div><dt>Własne napisy</dt><dd>Wgrasz plik z telefonu lub komputera i dopasujesz czas oraz wielkość liter.</dd></div>
+      <div><dt>Dźwięk Dolby i DTS</dt><dd>Działa też na przystawkach, które same go nie odtwarzają.</dd></div>
+      <div><dt>Aktualizacje w aplikacji</dt><dd>Nowa wersja zgłasza się sama. Login, ulubione i miejsca w filmach zostają.</dd></div>
+    </dl>
+  </section>
+
+  <section class="phones">
+    <div>
+      <h2>To samo w telefonie</h2>
+      <p>Działa w pionie i w poziomie. Podczas oglądania przesunięcie palcem w górę lub w dół zmienia kanał, a dwa dotknięcia wypełniają obrazem cały ekran.</p>
+    </div>
+    <ul>
+      <li><img loading="lazy" src="obrazy/tel-kanaly.webp" width="720" height="1507" alt="Lista kanałów na telefonie"></li>
+      <li><img loading="lazy" src="obrazy/tel-filmy.webp" width="720" height="1507" alt="Okładki filmów na telefonie"></li>
+      <li><img loading="lazy" src="obrazy/tel-program.webp" width="720" height="1507" alt="Program TV na telefonie"></li>
+    </ul>
+  </section>
+
+  <section id="instalacja" class="wide">
+    <h2>Instalacja</h2>
+    <p class="lead">Aplikacji nie ma w Sklepie Google. Pobierasz ją stąd, zawsze w najnowszej wersji.</p>
+    <div class="link">
+      <code id="adres">https://github.com/jokergdpl/JokerTV-wydania/releases/latest/download/JokerTV.apk</code>
+      <button type="button" id="kopiuj">Kopiuj link</button>
+    </div>
+    <div class="ways">
+      <div>
+        <h3>Na telewizorze lub przystawce</h3>
+        <ol>
+          <li>Zainstaluj ze Sklepu Play darmową aplikację <strong>Downloader by AFTVnews</strong>.</li>
+          <li>Otwórz ją i wpisz link z ramki powyżej.</li>
+          <li>Gdy telewizor zapyta o instalowanie z Downloadera, zezwól i wróć przyciskiem Wstecz.</li>
+          <li>Wybierz „Zainstaluj”, a potem „Otwórz”.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Na telefonie</h3>
+        <ol>
+          <li>Dotknij „Pobierz Joker TV” na górze tej strony.</li>
+          <li>Otwórz pobrany plik. Za pierwszym razem Android zapyta o zgodę na instalowanie z przeglądarki.</li>
+          <li>Wybierz „Zainstaluj”, a potem „Otwórz”.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Pierwsze uruchomienie</h3>
+        <ol>
+          <li>Przeczytaj i zaakceptuj regulamin.</li>
+          <li>Wpisz adres serwera, login i hasło od swojego dostawcy albo cały link M3U.</li>
+          <li>Poczekaj, aż joker zbierze listę kanałów.</li>
+          <li>Przytrzymaj OK na kanale, żeby dodać go do ulubionych.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="fair">
+    <div>
+      <h2>Tylko odtwarzacz</h2>
+      <p>Joker TV nie zawiera kanałów, filmów, list ani loginów i ich nie sprzedaje ani nie poleca. Korzystasz z własnych danych od wybranego dostawcy i odpowiadasz za legalność tego, co oglądasz.</p>
+    </div>
+    <div>
+      <h2>Twoje dane zostają u Ciebie</h2>
+      <p>Login, hasło, ulubione i historia są zapisane tylko na Twoim urządzeniu. Aplikacja nie zbiera statystyk. Autor widzi jedynie łączną liczbę pobrań, którą liczy GitHub.</p>
+    </div>
+  </section>
+
+  <section id="pytania" class="wide">
+    <h2>Pytania</h2>
+    <details><summary>Czy zadziała na telewizorze LG albo Samsung?</summary><p>Nie bezpośrednio, bo te telewizory nie mają Androida. Wystarczy podłączyć przystawkę z Android TV lub Google TV.</p></details>
+    <details><summary>Android pyta o przeskanowanie aplikacji. Co zrobić?</summary><p>Wybierz skanowanie. Google Play Protect sprawdza tak aplikacje spoza Sklepu, których jeszcze nie zna.</p></details>
+    <details><summary>Skąd wziąć login i kanały?</summary><p>Od swojego dostawcy telewizji internetowej. Autor Joker TV ich nie udostępnia i nie pomaga ich szukać.</p></details>
+    <details><summary>Nie widzę filmów i seriali.</summary><p>Zaloguj się adresem serwera, loginem i hasłem, a nie samą listą M3U. Filmy i seriale zależą też od tego, co udostępnia dostawca.</p></details>
+    <details><summary>Jak włączyć numery kanałów z UPC?</summary><p>W aplikacji wejdź w Ustawienia, potem „Własny układ kanałów” i wybierz dekoder Horizon. Kanały, których nie ma Twój dostawca, zostaną pominięte.</p></details>
+    <details><summary>Ile to kosztuje?</summary><p>Nic. Joker TV powstaje hobbystycznie, bez reklam i płatnych dodatków.</p></details>
+  </section>
+</main>
+
+<footer>
+  <img src="obrazy/telewizorek.webp" width="283" height="328" alt="" loading="lazy">
+  <div>
+    <p class="big">Masz uwagę albo pomysł? Napisz: <a href="mailto:app.joker.tv@gmail.com">app.joker.tv@gmail.com</a></p>
+    <p><a href="https://github.com/jokergdpl/JokerTV-wydania/blob/main/REGULAMIN.md">Regulamin i prywatność</a> <a href="https://github.com/jokergdpl/JokerTV-wydania/releases">Wszystkie wersje</a> <a href="https://github.com/jokergdpl/JokerTV-wydania">GitHub</a></p>
+    <p>Autor: Marcin „Joker”. Nazwy platform i producentów należą do ich właścicieli; Joker TV nie jest z nimi związany.</p>
+  </div>
+</footer>
+
+<script>
+  const keys = [...document.querySelectorAll('.remote button')];
+  const screen = document.getElementById('ekran');
+  const number = document.getElementById('numer');
+  let hide;
+  function tune(i) {
+    const k = keys[i];
+    if (!k) return;
+    keys.forEach(b => b.setAttribute('aria-pressed', b === k));
+    screen.src = 'obrazy/' + k.dataset.img + '.webp';
+    screen.alt = k.dataset.alt;
+    number.textContent = i + 1;
+    number.classList.add('on');
+    clearTimeout(hide);
+    hide = setTimeout(() => number.classList.remove('on'), 1200);
+  }
+  keys.forEach((k, i) => k.addEventListener('click', () => tune(i)));
+  addEventListener('keydown', e => {
+    if (!e.ctrlKey && !e.metaKey && !e.altKey && e.key >= '1' && e.key <= '6') tune(e.key - 1);
+  });
+  // Pozostale ekrany w tle, zeby przelaczanie bylo natychmiastowe
+  addEventListener('load', () => keys.slice(1).forEach(k => { new Image().src = 'obrazy/' + k.dataset.img + '.webp'; }));
+  const copy = document.getElementById('kopiuj');
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(document.getElementById('adres').textContent);
+      copy.textContent = 'Skopiowano';
+    } catch (e) {
+      getSelection().selectAllChildren(document.getElementById('adres'));
+      copy.textContent = 'Zaznaczono, skopiuj';
+    }
+    setTimeout(() => { copy.textContent = 'Kopiuj link'; }, 2500);
+  });
+</script>
+</body>
+</html>
