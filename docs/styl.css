@@ -80,6 +80,9 @@ footer { display: flex; gap: 2rem; align-items: end; padding: 1rem 0 3rem; }
 footer img { width: 7rem; flex: none; background: var(--violet); padding: .9rem .9rem 0; border-radius: 18px 14px 16px 20px; }
 footer p + p { margin-top: .6rem; color: var(--soft); font-size: 1rem; }
 footer p a { margin-right: 1.25rem; }
+.coffee a { display: inline-block; margin: 0 .6rem .4rem 0; padding: .55rem 1.1rem; background: var(--green); color: var(--night); text-decoration: none; border-radius: 12px 10px 14px 9px; }
+.coffee a:hover { background: #A2EE6A; }
+footer .coffee + p { color: inherit; font-size: 1.35rem; margin-top: 1rem; }
 .big { font-size: 1.35rem; font-weight: 600; }
 
 @media (max-width: 70rem) {

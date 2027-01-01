@@ -63,7 +63,7 @@ Przydatne przyciski na pilocie:
 | Przycisk | Co robi |
 |---|---|
 | OK na kanale | włącza kanał |
-| Przytrzymane OK | dodaje do ulubionych |
+| Przytrzymane OK | dodaje do ulubionych, a we „Własnych” zmienia też jakość tego kanału |
 | Góra / dół lub CH+ / CH− | zmienia kanał podczas oglądania |
 | Cyfry | przechodzi do kanału o tym numerze |
 | Menu | otwiera Ustawienia |
@@ -71,6 +71,10 @@ Przydatne przyciski na pilocie:
 ## Wymagania
 
 Android 7.0 lub nowszy. Telewizory LG (webOS) i Samsung (Tizen) nie mają Androida, więc potrzebują przystawki z Android TV.
+
+## Postaw kawę
+
+Joker TV jest darmowy i taki zostanie. Jeśli Ci się przydaje, możesz **[postawić autorowi kawę](https://cuplink.to/jokertv)**. Wpłata jest dobrowolna i niczego nie odblokowuje.
 
 ## Kontakt
 
