@@ -11,7 +11,8 @@ Darmowy odtwarzacz IPTV na telewizory i przystawki z Android TV lub Google TV or
 ## Co potrafi
 
 - **Kanały i program TV:** przy każdym kanale widać trwającą audycję, a przewodnik pokazuje program godzina po godzinie.
-- **Własny układ kanałów:** numery jak w UPC (Play) na dekoderze Horizon, każdy kanał raz, w najlepszej jakości.
+- **Własny układ kanałów:** numery jak na dekoderze UPC (Play) Horizon lub Mediabox, Polsat Box, CANAL+, Orange albo Vectra, w najlepszej jakości.
+- **Trzy wyglądy:** fioletowy Joker, jasny Light bez ozdób i ciemnoszary Grafit.
 - **Wznawianie po zacięciu:** gdy kanał przestaje odbierać dane, aplikacja sama łączy się od nowa.
 - **Filmy i seriale:** okładki, opisy, ulubione i „Oglądaj dalej” od miejsca przerwania.
 - **Wyszukiwarka:** filtr rodzaju, sortowanie po nazwie, dacie dodania i ocenie, widok okładek lub listy.
