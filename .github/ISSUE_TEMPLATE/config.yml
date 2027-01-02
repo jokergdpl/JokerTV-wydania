@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: E-mail
+    url: https://jokergdpl.github.io/JokerTV-wydania/
+    about: Wolisz napisać? / Prefer e-mail? app.joker.tv@gmail.com
+  - name: Luka w zabezpieczeniach / Security problem
+    url: https://github.com/jokergdpl/JokerTV-wydania/blob/main/SECURITY.md
+    about: Nie zgłaszaj jej publicznie. / Do not report it publicly.

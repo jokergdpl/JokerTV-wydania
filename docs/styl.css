@@ -95,6 +95,7 @@ footer .coffee + p { color: inherit; font-size: 1.35rem; margin-top: 1rem; }
   .ways { grid-template-columns: 1fr; }
 }
 @media (max-width: 42rem) {
+  html[lang=en] .pitch h1 + p { padding-right: 6.5rem; }
   nav, .stage, .remote, .wide, .fair, footer { width: calc(100% - 2.25rem); }
   nav { gap: 1.1rem; font-size: 1rem; }
   nav a:nth-child(2) { display: none; }

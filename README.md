@@ -1,5 +1,7 @@
 # Joker TV
 
+**Polski** | [English](README.en.md)
+
 Darmowy odtwarzacz IPTV na telewizory i przystawki z Android TV lub Google TV oraz telefony z Androidem. Bez reklam i bez zakładania konta.
 
 **[Pobierz najnowszą wersję (APK)](https://github.com/jokergdpl/JokerTV-wydania/releases/latest/download/JokerTV.apk)** | **[Strona aplikacji](https://jokergdpl.github.io/JokerTV-wydania/)** | [Regulamin i prywatność](REGULAMIN.md)
@@ -12,6 +14,7 @@ Darmowy odtwarzacz IPTV na telewizory i przystawki z Android TV lub Google TV or
 
 - **Kanały i program TV:** przy każdym kanale widać trwającą audycję, a przewodnik pokazuje program godzina po godzinie.
 - **Własny układ kanałów:** numery jak na dekoderze UPC (Play) Horizon lub Mediabox, Polsat Box, CANAL+, Orange albo Vectra, w najlepszej jakości.
+- **Po polsku i po angielsku:** język wybierasz przy pierwszym uruchomieniu.
 - **Trzy wyglądy:** fioletowy Joker, jasny Light bez ozdób i ciemnoszary Grafit.
 - **Wznawianie po zacięciu:** gdy kanał przestaje odbierać dane, aplikacja sama łączy się od nowa.
 - **Filmy i seriale:** okładki, opisy, ulubione i „Oglądaj dalej” od miejsca przerwania.
@@ -78,6 +81,6 @@ Joker TV jest darmowy i taki zostanie. Jeśli Ci się przydaje, możesz **[posta
 
 ## Kontakt
 
-Uwagi i pomysły: app.joker.tv@gmail.com
+Uwagi i pomysły: [formularz zgłoszeń](https://github.com/jokergdpl/JokerTV-wydania/issues/new/choose) albo app.joker.tv@gmail.com. [Jak pomóc](CONTRIBUTING.md), [bezpieczeństwo](SECURITY.md), [zasady](CODE_OF_CONDUCT.md), [licencja](LICENSE).
 
 Autor: Marcin „Joker”. Aplikacja powstaje hobbystycznie i jest darmowa. Zawiera biblioteki AndroidX Media3, AndroidX RecyclerView, ZXing (Apache 2.0) oraz FFmpeg 6.0.1 (LGPL 2.1, źródła: ffmpeg.org). Nazwy platform i producentów należą do ich właścicieli; Joker TV nie jest z nimi związany.

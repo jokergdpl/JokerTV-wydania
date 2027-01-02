@@ -1,0 +1,45 @@
+name: Błąd / Bug
+description: Coś nie działa / Something does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Nie wklejaj loginu, hasła, linku M3U ani adresu serwera.** Zakryj je też na zrzutach. Zgłoszenie zobaczy każdy.
+
+        **Do not paste your username, password, M3U link or server address.** Cover them in screenshots too. Everyone can see this report.
+  - type: textarea
+    id: opis
+    attributes:
+      label: Co się dzieje? / What happens?
+      placeholder: Otwieram Filmy, naciskam w dół i… / I open Movies, press down and…
+    validations:
+      required: true
+  - type: textarea
+    id: oczekiwane
+    attributes:
+      label: Co powinno się stać? / What should happen?
+    validations:
+      required: false
+  - type: input
+    id: wersja
+    attributes:
+      label: Wersja aplikacji / App version
+      description: Ustawienia → O aplikacji / Settings → About
+      placeholder: "1.4"
+    validations:
+      required: true
+  - type: input
+    id: urzadzenie
+    attributes:
+      label: Urządzenie i wersja Androida / Device and Android version
+      placeholder: Xiaomi TV Box S, Android 14
+    validations:
+      required: true
+  - type: checkboxes
+    id: sprawdzone
+    attributes:
+      label: Przed wysłaniem / Before sending
+      options:
+        - label: Nie ma tu loginu, hasła ani linku M3U / There is no username, password or M3U link here
+          required: true
