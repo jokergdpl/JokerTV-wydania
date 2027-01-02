@@ -17,9 +17,9 @@ Free IPTV player for TVs and boxes with Android TV or Google TV, and for Android
 - **Three themes:** purple Joker, plain bright Light and dark grey Graphite.
 - **Recovers from freezes:** when a channel stops receiving data, the app reconnects by itself.
 - **Movies and series:** covers, descriptions, favourites and “Continue watching” from where you stopped.
-- **Search:** genre filter, sorting by name, date added and rating, as covers or a list.
+- **Search and categories:** genre filter, sorting by name, date added and rating, as covers or a list.
 - **Your own subtitles:** a file from your phone or computer, with adjustable timing and size.
-- **Dolby and DTS sound**, also on devices that cannot play it themselves.
+- **Dolby and DTS sound**, also on devices that cannot play it themselves. If the sound is out of sync, you can shift it.
 - **Updates** straight from the app. Your sign-in and favourites stay.
 
 ## Pictures
@@ -29,6 +29,8 @@ Free IPTV player for TVs and boxes with Android TV or Google TV, and for Android
 | ![TV guide](docs/en/obrazy/tv-program.webp) | ![Movies](docs/en/obrazy/tv-filmy.webp) |
 | **Movie page** | **Search** |
 | ![Movie page](docs/en/obrazy/tv-film.webp) | ![Search](docs/en/obrazy/tv-szukaj.webp) |
+| **Watching** | **Settings** |
+| ![Watching](docs/en/obrazy/tv-odtwarzacz.webp) | ![Settings](docs/en/obrazy/tv-ustawienia.webp) |
 
 On a phone:
 
@@ -65,7 +67,8 @@ Useful buttons on the remote:
 | Button | What it does |
 |---|---|
 | OK on a channel | starts the channel |
-| Hold OK | adds to favourites |
+| Hold OK while watching | shifts the sound and shows picture and sound details |
+| Hold OK in a list | adds to favourites |
 | Up / down or CH+ / CH− | changes the channel while watching |
 | Digits | go to the channel with that number |
 | Menu | opens Settings |

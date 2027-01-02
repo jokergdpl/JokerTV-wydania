@@ -57,6 +57,7 @@
       <button type="button" aria-pressed="false" data-img="tv-film" data-alt="Strona filmu z opisem, oceną i przyciskiem Oglądaj"><b>4</b> Opis filmu</button>
       <button type="button" aria-pressed="false" data-img="tv-szukaj" data-alt="Wyszukiwarka z filtrem rodzaju, sortowaniem i listą wyników"><b>5</b> Szukanie</button>
       <button type="button" aria-pressed="false" data-img="tv-odtwarzacz" data-alt="Oglądanie kanału z paskiem trwającej audycji"><b>6</b> Oglądanie</button>
+      <button type="button" aria-pressed="false" data-img="tv-ustawienia" data-alt="Ustawienia w czterech grupach z ikonami"><b>7</b> Ustawienia</button>
     </div>
     <p>Naciśnij przycisk albo cyfrę na klawiaturze. Kanały, filmy i plakaty na zdjęciach są zmyślone.</p>
   </div>
@@ -70,9 +71,9 @@
       <div><dt>Numery jak na dekoderze</dt><dd>Zakładka „Własne” układa kanały pod numerami znanymi z dekodera: UPC (Play), Polsat Box, CANAL+, Orange albo Vectra. Kanały są w najlepszej dostępnej jakości.</dd></div>
       <div><dt>Sam wraca po zacięciu</dt><dd>Gdy kanał przestaje odbierać dane, aplikacja po chwili łączy się od nowa. Nie trzeba przełączać tam i z powrotem.</dd></div>
       <div><dt>Filmy i seriale od miejsca przerwania</dt><dd>Zaczęte tytuły czekają w „Oglądaj dalej”, a po odcinku jest następny.</dd></div>
-      <div><dt>Szukanie po rodzaju</dt><dd>Komedie, kryminały, dokumenty. Wyniki ułożysz alfabetycznie, od najnowszych albo według oceny, jako okładki lub listę.</dd></div>
+      <div><dt>Rodzaj, kolejność i oceny</dt><dd>W wyszukiwarce i w każdej kategorii wybierzesz rodzaj, a tytuły ułożysz alfabetycznie, od najnowszych albo według oceny. Jako okładki lub listę z oceną i rokiem.</dd></div>
       <div><dt>Własne napisy</dt><dd>Wgrasz plik z telefonu lub komputera i dopasujesz czas oraz wielkość liter.</dd></div>
-      <div><dt>Dźwięk Dolby i DTS</dt><dd>Działa też na przystawkach, które same go nie odtwarzają.</dd></div>
+      <div><dt>Dźwięk Dolby i DTS</dt><dd>Działa też na przystawkach, które same go nie odtwarzają. Gdy kanał ma dźwięk obok obrazu, przesuniesz go pilotem.</dd></div>
       <div><dt>Aktualizacje w aplikacji</dt><dd>Nowa wersja zgłasza się sama. Login, ulubione i miejsca w filmach zostają.</dd></div>
     </dl>
   </section>
@@ -176,7 +177,7 @@
   }
   keys.forEach((k, i) => k.addEventListener('click', () => tune(i)));
   addEventListener('keydown', e => {
-    if (!e.ctrlKey && !e.metaKey && !e.altKey && e.key >= '1' && e.key <= '6') tune(e.key - 1);
+    if (!e.ctrlKey && !e.metaKey && !e.altKey && e.key >= '1' && e.key <= '7') tune(e.key - 1);
   });
   // Pozostale ekrany w tle, zeby przelaczanie bylo natychmiastowe
   addEventListener('load', () => keys.slice(1).forEach(k => { new Image().src = 'obrazy/' + k.dataset.img + '.webp'; }));

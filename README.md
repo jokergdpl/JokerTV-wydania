@@ -18,9 +18,9 @@ Darmowy odtwarzacz IPTV na telewizory i przystawki z Android TV lub Google TV or
 - **Trzy wyglądy:** fioletowy Joker, jasny Light bez ozdób i ciemnoszary Grafit.
 - **Wznawianie po zacięciu:** gdy kanał przestaje odbierać dane, aplikacja sama łączy się od nowa.
 - **Filmy i seriale:** okładki, opisy, ulubione i „Oglądaj dalej” od miejsca przerwania.
-- **Wyszukiwarka:** filtr rodzaju, sortowanie po nazwie, dacie dodania i ocenie, widok okładek lub listy.
+- **Wyszukiwarka i kategorie:** filtr rodzaju, sortowanie po nazwie, dacie dodania i ocenie, widok okładek lub listy.
 - **Własne napisy:** plik z telefonu lub komputera, z regulacją czasu i wielkości.
-- **Dźwięk Dolby i DTS** także na urządzeniach, które same go nie odtwarzają.
+- **Dźwięk Dolby i DTS** także na urządzeniach, które same go nie odtwarzają. Gdy dźwięk nie zgadza się z obrazem, można go przesunąć.
 - **Aktualizacje** prosto z aplikacji. Login i ulubione zostają.
 
 ## Zdjęcia
@@ -30,6 +30,8 @@ Darmowy odtwarzacz IPTV na telewizory i przystawki z Android TV lub Google TV or
 | ![Program TV](docs/obrazy/tv-program.webp) | ![Filmy](docs/obrazy/tv-filmy.webp) |
 | **Opis filmu** | **Wyszukiwarka** |
 | ![Opis filmu](docs/obrazy/tv-film.webp) | ![Wyszukiwarka](docs/obrazy/tv-szukaj.webp) |
+| **Oglądanie** | **Ustawienia** |
+| ![Oglądanie](docs/obrazy/tv-odtwarzacz.webp) | ![Ustawienia](docs/obrazy/tv-ustawienia.webp) |
 
 Na telefonie:
 
@@ -66,7 +68,8 @@ Przydatne przyciski na pilocie:
 | Przycisk | Co robi |
 |---|---|
 | OK na kanale | włącza kanał |
-| Przytrzymane OK | dodaje do ulubionych, a we „Własnych” zmienia też jakość tego kanału |
+| Przytrzymane OK podczas oglądania | przesuwa dźwięk i pokazuje informacje o obrazie |
+| Przytrzymane OK na liście | dodaje do ulubionych, a we „Własnych” zmienia też jakość tego kanału |
 | Góra / dół lub CH+ / CH− | zmienia kanał podczas oglądania |
 | Cyfry | przechodzi do kanału o tym numerze |
 | Menu | otwiera Ustawienia |

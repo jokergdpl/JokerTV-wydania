@@ -57,6 +57,7 @@
       <button type="button" aria-pressed="false" data-img="tv-film" data-alt="Movie page with a description, rating and Watch button"><b>4</b> Movie page</button>
       <button type="button" aria-pressed="false" data-img="tv-szukaj" data-alt="Search with a genre filter, sorting and a list of results"><b>5</b> Search</button>
       <button type="button" aria-pressed="false" data-img="tv-odtwarzacz" data-alt="Watching a channel with a bar showing the current programme"><b>6</b> Watching</button>
+      <button type="button" aria-pressed="false" data-img="tv-ustawienia" data-alt="Settings in four groups with icons"><b>7</b> Settings</button>
     </div>
     <p>Press a button or a digit on your keyboard. The channels, movies and posters in the pictures are made up.</p>
   </div>
@@ -70,9 +71,9 @@
       <div><dt>Polish and English</dt><dd>The app asks for your language when you first open it, and then which countries' channels you want to see.</dd></div>
       <div><dt>Recovers from freezes</dt><dd>When a channel stops receiving data, the app reconnects after a moment. No need to switch away and back.</dd></div>
       <div><dt>Movies and series from where you stopped</dt><dd>Titles you have started wait in “Continue watching”, and the next episode follows on.</dd></div>
-      <div><dt>Search by genre</dt><dd>Comedy, crime, documentaries. Sort the results from A to Z, newest first or by rating, as covers or a list.</dd></div>
+      <div><dt>Genre, order and ratings</dt><dd>In search and in every category you can pick a genre and sort titles from A to Z, newest first or by rating. View them as covers, or as a list with the rating and year.</dd></div>
       <div><dt>Your own subtitles</dt><dd>Send a file from your phone or computer, then adjust the timing and text size.</dd></div>
-      <div><dt>Dolby and DTS sound</dt><dd>It also works on boxes that cannot play it themselves.</dd></div>
+      <div><dt>Dolby and DTS sound</dt><dd>It also works on boxes that cannot play it themselves. If a channel is out of sync, shift the sound with the remote.</dd></div>
       <div><dt>Updates inside the app</dt><dd>New versions announce themselves. Your sign-in, favourites and places in movies stay.</dd></div>
     </dl>
   </section>
@@ -176,7 +177,7 @@
   }
   keys.forEach((k, i) => k.addEventListener('click', () => tune(i)));
   addEventListener('keydown', e => {
-    if (!e.ctrlKey && !e.metaKey && !e.altKey && e.key >= '1' && e.key <= '6') tune(e.key - 1);
+    if (!e.ctrlKey && !e.metaKey && !e.altKey && e.key >= '1' && e.key <= '7') tune(e.key - 1);
   });
   // Pozostale ekrany w tle, zeby przelaczanie bylo natychmiastowe
   addEventListener('load', () => keys.slice(1).forEach(k => { new Image().src = 'obrazy/' + k.dataset.img + '.webp'; }));
